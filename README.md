@@ -20,7 +20,7 @@
 использовать команду в терминале приложения Visual Studio Code 
 ```git clone https://github.com/quardex-team/KISP_24_1_AndreevAlexandr_MD/tree/main```
 
-## **Команды**
+## Команды
 ```
 - cd [путь к склоннированному репозиторию] 
 
