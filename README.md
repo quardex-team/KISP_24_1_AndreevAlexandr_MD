@@ -20,6 +20,7 @@
 использовать команду в терминале приложения Visual Studio Code 
 ```git clone https://github.com/quardex-team/KISP_24_1_AndreevAlexandr_MD/tree/main```
 
+<br/>
 **Команды**
 ```
 - cd [путь к склоннированному репозиторию] 
@@ -55,6 +56,6 @@
 - git branch название ветки - создать новую ветку
 
 - git switch название ветки - переключится на другую ветку
-
 ```
+</div>
 
