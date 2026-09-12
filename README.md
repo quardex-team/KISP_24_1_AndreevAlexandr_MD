@@ -19,7 +19,7 @@ pnpm create expo-app            # pnpm
 bun create expo                 # Bun
 ```
 ---
-**P.S.** Вы можете выбрать другой шаблон, добавив соответствующую [--template опцию](https://docs.expo.dev/more/create-expo/#--template)
+**P.S.** Вы можете выбрать другой шаблон, добавив соответствующую [--template опцию.](https://docs.expo.dev/more/create-expo/#--template)
 
 
 
