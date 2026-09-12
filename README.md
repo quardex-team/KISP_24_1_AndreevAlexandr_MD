@@ -7,6 +7,19 @@
 | Компонент | Поддерживаемые версии / ОС |
 | :--- | :--- |
 | **Node.js** | Свежая **LTS** версия |
-| **Операционные системы** | 🌐 macOS, Windows (PowerShell / WSL 2), Linux |
+| **Операционные системы** | macOS, Windows (PowerShell / WSL 2), Linux |
+
+Создание проекта рекомендуется с помощью, [create-expo-app](https://docs.expo.dev/more/create-expo/). Проект по умолчанию включает примеры кода, которые помогут начать работу. 
+
+Для создания нового проекта выполняем команду:
+``` 
+npx create-expo-app@latest      # npm
+yarn create expo-app            # Yarn
+pnpm create expo-app            # pnpm
+bun create expo                 # Bun
+```
+---
+**P.S.** Вы можете выбрать другой шаблон, добавив соответствующую [--template опцию](https://docs.expo.dev/more/create-expo/#--template)
+
 
 
