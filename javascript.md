@@ -2891,19 +2891,4 @@ console.log(calculateOrder("unknown", 2));    // "Неизвестный тип 
 
 ## 16. Источники
 
-Основной учебник: [Современный учебник JavaScript](https://learn.javascript.ru/).
-
-Разделы по темам конспекта:
-
-1. [Преобразование типов](https://learn.javascript.ru/type-conversions).
-2. [Базовые операторы, математика](https://learn.javascript.ru/operators).
-3. [Операторы сравнения](https://learn.javascript.ru/comparison).
-4. [Условное ветвление: if, '?'](https://learn.javascript.ru/ifelse).
-5. [Логические операторы](https://learn.javascript.ru/logical-operators).
-6. [Операторы нулевого слияния и присваивания: '??', '??='](https://learn.javascript.ru/nullish-operators).
-7. [Циклы while и for](https://learn.javascript.ru/while-for).
-8. [Конструкция switch](https://learn.javascript.ru/switch).
-9. [Функции](https://learn.javascript.ru/function-basics).
-10. [Function Expression](https://learn.javascript.ru/function-expressions).
-11. [Стрелочные функции, основы](https://learn.javascript.ru/arrow-functions-basics).
-12. [Особенности JavaScript](https://learn.javascript.ru/javascript-specials).
+> Учебное пособие: [Современный учебник JavaScript](https://learn.javascript.ru/).
